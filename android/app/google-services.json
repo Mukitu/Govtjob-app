@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229453593146",
+    "project_id": "porikkhok",
+    "storage_bucket": "porikkhok.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229453593146:android:b08e890e7b177e3c369303",
+        "android_client_info": {
+          "package_name": "com.example.porikkhok"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3oFxbvfjx8gM6X6WD0bEMbdpd-O8IXO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
